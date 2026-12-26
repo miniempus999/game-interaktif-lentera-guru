@@ -1,0 +1,6 @@
+{
+  "name": "AES CLASS",
+  "description": "Kota belajar 3D interaktif dengan materi gedung, kuis koin, toko aksesori, papan guru real-time, ekspor laporan Word, dan tiga mini-game balap 3D.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
