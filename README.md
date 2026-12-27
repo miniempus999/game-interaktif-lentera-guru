@@ -15,7 +15,7 @@ Jika setelah di-push ke GitHub tampilan berbeda jauh, hampir selalu penyebabnya 
 Salin isi folder **`public/`** (bukan `src/`) ke folder game di repo `Lentera-Guru`, misalnya `public/game-interaktif/`:
 - `aes-class.html` (ubah nama menjadi `index.html` jika perlu)
 - `vendor/` (`GLTFLoader.js`, `SkeletonUtils.js`, `fflate.min.js`, `FBXLoader.js`, `xlsx.full.min.js`)
-- `src/assets/images/` (`lentera_arena_hero_1798199193893.jpg`, `lentera_login_arcade_1798199192692.jpg`)
+- `src/assets/images/` (`lentera_arena_hero_1798199193893.jpg`, `lentera_login_arcade_1798199192692.jpg`, `tts_robot_bg_1798364970022.jpg`, `jk_robot_bg_1798364970256.jpg`)
 
 Lalu buka dari kartu **Game Interaktif** menggunakan link atau `<iframe>`:
 ```html
